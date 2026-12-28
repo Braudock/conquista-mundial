@@ -1,0 +1,59 @@
+{
+  "note": "Lacunas das séries públicas. Cada valor traz fonte, ano e se é estimativa. Não substituem um dado oficial quando a série principal existe.",
+  "countries": {
+    "TWN": {
+      "population": { "value": 23299000, "year": 2025, "source": "DGBAS, Statistical Yearbook of the Republic of China 2025, tabela de população (23.299 mil no fim de 2025)", "estimated": false },
+      "gdpUsd": { "value": 920585000000, "year": 2025, "source": "FMI, World Economic Outlook, PIB nominal de Taiwan 2025 (US$ 920,585 bilhões)", "estimated": false },
+      "areaKm2": { "value": 36197, "year": 2025, "source": "Ministério das Relações Exteriores de Taiwan, Taiwan at a Glance 2025-2026", "estimated": false },
+      "gdpGrowth": { "value": 8.76, "year": 2025, "source": "DGBAS / FMI, crescimento real do PIB de Taiwan em 2025", "estimated": false },
+      "activeForces": { "value": 170000, "year": 2025, "source": "CIA World Factbook, edição final: aproximadamente 170.000 militares da ativa (2025), compilado por Diplomatica", "estimated": true },
+      "militarySpendUsd": { "value": 18187723316, "year": 2025, "source": "SIPRI Military Expenditure Database 1949-2025, Taiwan, US$ correntes", "estimated": false }
+    },
+    "VAT": {
+      "population": { "value": 882, "year": 2024, "source": "Governatorato dello Stato della Città del Vaticano, residentes em 31 dez 2024", "estimated": false },
+      "gdpUsd": { "value": 19800000, "year": 2021, "source": "Estimativa. O próprio Estado declara não ter sistema de produção nem PIB (comunicação nacional UNFCCC 2025). Proxy de ordem de grandeza citada em compilação pública a partir de estimativa tipo CIA, cerca de US$ 19,8 milhões. Não é conta nacional oficial.", "estimated": true },
+      "areaKm2": { "value": 0.44, "year": 2025, "source": "Vatican City State, First National Communication UNFCCC 2025", "estimated": false },
+      "gdpGrowth": { "value": 0.5, "year": 2025, "source": "Estimativa de jogo: o Vaticano não publica crescimento do PIB. Valor baixo e estável, documentado como hipótese.", "estimated": true },
+      "forestPct": { "value": 0, "year": 2025, "source": "Estimativa: território urbano murado, sem cobertura florestal relevante.", "estimated": true },
+      "activeForces": { "value": 134, "year": 2025, "source": "Guarda Suíça Pontifícia, relatório anual 2025: média de 134 militares no ano", "estimated": false },
+      "militarySpendUsd": { "value": 9500000, "year": 2024, "source": "Guarda Suíça Pontifícia, relatório 2024: despesas de cerca de 8,8 milhões de euros, convertidas de forma aproximada para dólares. Não inclui toda a Gendarmaria.", "estimated": true }
+    },
+    "PRK": {
+      "gdpUsd": { "value": 17199287595, "year": 2024, "source": "Divisão de Estatística da ONU, PIB nominal 2024 (US$ 17,199 bilhões). Banco Mundial e FMI não publicam série recente. O Banco da Coreia estima a RNB nominal de 2025 em cerca de US$ 33,79 bilhões; usamos o PIB da ONU por ser a grandeza comparável.", "estimated": true },
+      "gdpGrowth": { "value": 3.5, "year": 2025, "source": "Banco da Coreia, estimativa de crescimento real do PIB da Coreia do Norte em 2025", "estimated": true }
+    },
+    "ERI": {
+      "gdpUsd": { "value": 1917081260, "year": 2024, "source": "Divisão de Estatística da ONU, PIB nominal 2024. A série do Banco Mundial para a Eritreia está desatualizada.", "estimated": true }
+    },
+    "SSD": {
+      "gdpUsd": { "value": 5539000000, "year": 2025, "source": "FMI, World Economic Outlook, PIB nominal do Sudão do Sul 2025 (US$ 5,539 bilhões)", "estimated": false }
+    }
+  },
+  "forcesFallback": {
+    "BTN": { "value": 7500, "year": 2025, "source": "CIA World Factbook, edição final, via compilação Diplomatica", "estimated": true },
+    "COM": { "value": 600, "year": 2023, "source": "CIA World Factbook, edição final, via compilação Diplomatica", "estimated": true },
+    "SWZ": { "value": 3000, "year": 2025, "source": "CIA World Factbook, edição final, via compilação Diplomatica", "estimated": true },
+    "MDV": { "value": 3500, "year": 2025, "source": "CIA World Factbook, edição final, via compilação Diplomatica", "estimated": true },
+    "TON": { "value": 600, "year": 2025, "source": "CIA World Factbook, edição final, via compilação Diplomatica", "estimated": true },
+    "STP": { "value": 500, "year": 2023, "source": "CIA World Factbook, edição final, via compilação Diplomatica", "estimated": true },
+    "KNA": { "value": 200, "year": 2024, "source": "CIA World Factbook, edição final, via compilação Diplomatica", "estimated": true },
+    "AND": { "value": 250, "year": 2024, "source": "Estimativa: Andorra não mantém forças armadas próprias; o valor representa a polícia nacional em ordem de grandeza, usado só como defesa interna.", "estimated": true },
+    "LIE": { "value": 120, "year": 2024, "source": "Estimativa: Liechtenstein não tem exército desde 1868; o valor representa a polícia nacional em ordem de grandeza.", "estimated": true },
+    "MCO": { "value": 250, "year": 2024, "source": "Estimativa: Mônaco não tem exército de combate; carabineiros e força pública em ordem de grandeza.", "estimated": true },
+    "SMR": { "value": 100, "year": 2024, "source": "Estimativa: corpos militares e guardas de San Marino, ordem de grandeza, sem série do Banco Mundial.", "estimated": true },
+    "DMA": { "value": 0, "year": 2024, "source": "Estimativa documentada: Dominica não mantém forças armadas regulares; defesa cabe à polícia e a arranjos regionais. Efetivo de combate modelado como zero, com piso de segurança no motor do jogo.", "estimated": true },
+    "GRD": { "value": 0, "year": 2024, "source": "Estimativa documentada: Granada não mantém exército permanente; há força policial e guarda costeira. Efetivo de combate modelado como zero.", "estimated": true },
+    "KIR": { "value": 0, "year": 2024, "source": "Estimativa documentada: Kiribati não mantém forças armadas; segurança policial. Efetivo de combate modelado como zero.", "estimated": true },
+    "MHL": { "value": 0, "year": 2024, "source": "Estimativa documentada: Ilhas Marshall não mantêm forças armadas; defesa associada aos EUA pelo Compact of Free Association. Efetivo próprio modelado como zero.", "estimated": true },
+    "FSM": { "value": 0, "year": 2024, "source": "Estimativa documentada: Micronésia não mantém forças armadas; defesa associada aos EUA. Efetivo próprio modelado como zero.", "estimated": true },
+    "NRU": { "value": 0, "year": 2024, "source": "Estimativa documentada: Nauru não mantém forças armadas. Efetivo de combate modelado como zero.", "estimated": true },
+    "PLW": { "value": 0, "year": 2024, "source": "Estimativa documentada: Palau não mantém forças armadas; defesa associada aos EUA. Efetivo próprio modelado como zero.", "estimated": true },
+    "LCA": { "value": 0, "year": 2024, "source": "Estimativa documentada: Santa Lúcia não mantém exército permanente. Efetivo de combate modelado como zero.", "estimated": true },
+    "WSM": { "value": 0, "year": 2024, "source": "Estimativa documentada: Samoa não mantém forças armadas regulares. Efetivo de combate modelado como zero.", "estimated": true },
+    "SLB": { "value": 0, "year": 2024, "source": "Estimativa documentada: Ilhas Salomão não mantêm forças armadas permanentes após a dissolução da força de campo. Efetivo modelado como zero.", "estimated": true },
+    "VCT": { "value": 0, "year": 2024, "source": "Estimativa documentada: São Vicente e Granadinas não mantém exército permanente. Efetivo de combate modelado como zero.", "estimated": true },
+    "TUV": { "value": 0, "year": 2024, "source": "Estimativa documentada: Tuvalu não mantém forças armadas. Efetivo de combate modelado como zero.", "estimated": true },
+    "VUT": { "value": 0, "year": 2024, "source": "Estimativa documentada: Vanuatu não mantém exército permanente; há Força Móvel de Vanuatu ligada à polícia. Efetivo de combate modelado como zero.", "estimated": true }
+  },
+  "spendFallbackRule": "Quando SIPRI e Banco Mundial não trazem gasto militar, o jogo estima o orçamento como efetivo ativo × US$ 18.000, com piso de US$ 400.000 se houver efetivo e US$ 150.000 se o efetivo de combate for zero. A regra está marcada como estimativa no JSON gerado."
+}

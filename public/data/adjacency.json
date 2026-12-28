@@ -1,0 +1,5018 @@
+{
+  "version": 1,
+  "method": {
+    "source": "Natural Earth 1:50m admin 0 countries",
+    "landKm": 3.0,
+    "straitKm": 100.0,
+    "seaKm": 250.0,
+    "distance": "distância geodésica WGS84 entre os pontos mais próximos dos polígonos, após unir dependências ao soberano",
+    "land": "vizinho terrestre se a distância mínima for <= 3.0 km (tolerância da simplificação cartográfica)",
+    "sea": "estreito até 100.0 km vale para qualquer país; até 250.0 km vale quando pelo menos um dos dois não tem fronteira terrestre",
+    "isolated": "se um país ficar sem vizinho, liga-se ao país geograficamente mais próximo",
+    "symmetry": "a relação é simétrica"
+  },
+  "neighbors": {
+    "AFG": [
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PAK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TJK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TKM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UZB",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "AGO": [
+      {
+        "id": "COG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NAM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZMB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BWA",
+        "km": 30.7,
+        "kind": "mar"
+      }
+    ],
+    "ALB": [
+      {
+        "id": "GRC",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MNE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MKD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SRB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HRV",
+        "km": 69.3,
+        "kind": "mar"
+      },
+      {
+        "id": "ITA",
+        "km": 76.1,
+        "kind": "mar"
+      },
+      {
+        "id": "BIH",
+        "km": 79.0,
+        "kind": "mar"
+      }
+    ],
+    "AND": [
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ESP",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "ARE": [
+      {
+        "id": "OMN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SAU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "QAT",
+        "km": 40.0,
+        "kind": "mar"
+      },
+      {
+        "id": "IRN",
+        "km": 71.9,
+        "kind": "mar"
+      },
+      {
+        "id": "BHR",
+        "km": 193.0,
+        "kind": "mar"
+      }
+    ],
+    "ARG": [
+      {
+        "id": "BOL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PRY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "URY",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "ARM": [
+      {
+        "id": "AZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GEO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "ATG": [
+      {
+        "id": "GBR",
+        "km": 40.5,
+        "kind": "mar"
+      },
+      {
+        "id": "FRA",
+        "km": 61.8,
+        "kind": "mar"
+      },
+      {
+        "id": "KNA",
+        "km": 68.7,
+        "kind": "mar"
+      },
+      {
+        "id": "NLD",
+        "km": 115.4,
+        "kind": "mar"
+      },
+      {
+        "id": "DMA",
+        "km": 154.1,
+        "kind": "mar"
+      }
+    ],
+    "AUS": [
+      {
+        "id": "PNG",
+        "km": 93.0,
+        "kind": "mar"
+      },
+      {
+        "id": "IDN",
+        "km": 165.0,
+        "kind": "mar"
+      }
+    ],
+    "AUT": [
+      {
+        "id": "CZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ITA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LIE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HRV",
+        "km": 35.1,
+        "kind": "mar"
+      }
+    ],
+    "AZE": [
+      {
+        "id": "ARM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GEO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "BDI": [
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RWA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UGA",
+        "km": 96.0,
+        "kind": "mar"
+      }
+    ],
+    "BEL": [
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LUX",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NLD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GBR",
+        "km": 80.1,
+        "kind": "mar"
+      }
+    ],
+    "BEN": [
+      {
+        "id": "BFA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NER",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NGA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TGO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GHA",
+        "km": 43.2,
+        "kind": "mar"
+      }
+    ],
+    "BFA": [
+      {
+        "id": "BEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CIV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GHA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MLI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NER",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TGO",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "BGD": [
+      {
+        "id": "IND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NPL",
+        "km": 25.1,
+        "kind": "mar"
+      },
+      {
+        "id": "BTN",
+        "km": 46.8,
+        "kind": "mar"
+      },
+      {
+        "id": "CHN",
+        "km": 95.3,
+        "kind": "mar"
+      }
+    ],
+    "BGR": [
+      {
+        "id": "GRC",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MKD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ROU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SRB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "BHR": [
+      {
+        "id": "SAU",
+        "km": 26.3,
+        "kind": "mar"
+      },
+      {
+        "id": "QAT",
+        "km": 34.0,
+        "kind": "mar"
+      },
+      {
+        "id": "ARE",
+        "km": 193.0,
+        "kind": "mar"
+      },
+      {
+        "id": "IRN",
+        "km": 205.6,
+        "kind": "mar"
+      }
+    ],
+    "BHS": [
+      {
+        "id": "GBR",
+        "km": 67.4,
+        "kind": "mar"
+      },
+      {
+        "id": "CUB",
+        "km": 88.8,
+        "kind": "mar"
+      },
+      {
+        "id": "HTI",
+        "km": 102.5,
+        "kind": "mar"
+      },
+      {
+        "id": "USA",
+        "km": 105.5,
+        "kind": "mar"
+      },
+      {
+        "id": "DOM",
+        "km": 201.0,
+        "kind": "mar"
+      }
+    ],
+    "BIH": [
+      {
+        "id": "HRV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MNE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SRB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVN",
+        "km": 47.6,
+        "kind": "mar"
+      },
+      {
+        "id": "HUN",
+        "km": 69.0,
+        "kind": "mar"
+      },
+      {
+        "id": "ALB",
+        "km": 79.0,
+        "kind": "mar"
+      }
+    ],
+    "BLR": [
+      {
+        "id": "LVA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LTU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "POL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UKR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "BLZ": [
+      {
+        "id": "GTM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MEX",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HND",
+        "km": 59.6,
+        "kind": "mar"
+      }
+    ],
+    "BOL": [
+      {
+        "id": "ARG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PRY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PER",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "BRA": [
+      {
+        "id": "ARG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BOL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GUY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PRY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PER",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SUR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "URY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "VEN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "BRB": [
+      {
+        "id": "LCA",
+        "km": 146.8,
+        "kind": "mar"
+      },
+      {
+        "id": "VCT",
+        "km": 160.1,
+        "kind": "mar"
+      },
+      {
+        "id": "FRA",
+        "km": 179.7,
+        "kind": "mar"
+      },
+      {
+        "id": "TTO",
+        "km": 220.3,
+        "kind": "mar"
+      },
+      {
+        "id": "GRD",
+        "km": 236.7,
+        "kind": "mar"
+      }
+    ],
+    "BRN": [
+      {
+        "id": "MYS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IDN",
+        "km": 44.2,
+        "kind": "mar"
+      }
+    ],
+    "BTN": [
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BGD",
+        "km": 46.8,
+        "kind": "mar"
+      },
+      {
+        "id": "NPL",
+        "km": 68.0,
+        "kind": "mar"
+      }
+    ],
+    "BWA": [
+      {
+        "id": "NAM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZMB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZWE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "AGO",
+        "km": 30.7,
+        "kind": "mar"
+      }
+    ],
+    "CAF": [
+      {
+        "id": "CMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TCD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SSD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SDN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "CAN": [
+      {
+        "id": "USA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 20.0,
+        "kind": "mar"
+      },
+      {
+        "id": "DNK",
+        "km": 52.8,
+        "kind": "mar"
+      }
+    ],
+    "CHE": [
+      {
+        "id": "AUT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ITA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LIE",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "CHL": [
+      {
+        "id": "ARG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BOL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PER",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "CHN": [
+      {
+        "id": "AFG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BTN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KAZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PRK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KGZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LAO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MNG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NPL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PAK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TJK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "VNM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TWN",
+        "km": 8.3,
+        "kind": "mar"
+      },
+      {
+        "id": "BGD",
+        "km": 95.3,
+        "kind": "mar"
+      }
+    ],
+    "CIV": [
+      {
+        "id": "BFA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GHA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MLI",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "CMR": [
+      {
+        "id": "CAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TCD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GNQ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GAB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NGA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NER",
+        "km": 85.2,
+        "kind": "mar"
+      }
+    ],
+    "COD": [
+      {
+        "id": "AGO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BDI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RWA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SSD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UGA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZMB",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "COG": [
+      {
+        "id": "AGO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GAB",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "COL": [
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ECU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PAN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PER",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "VEN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "COM": [
+      {
+        "id": "FRA",
+        "km": 69.8,
+        "kind": "mar"
+      }
+    ],
+    "CPV": [
+      {
+        "id": "SEN",
+        "km": 572.4,
+        "kind": "mais-proximo"
+      }
+    ],
+    "CRI": [
+      {
+        "id": "NIC",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PAN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "CUB": [
+      {
+        "id": "HTI",
+        "km": 88.4,
+        "kind": "mar"
+      },
+      {
+        "id": "BHS",
+        "km": 88.8,
+        "kind": "mar"
+      },
+      {
+        "id": "JAM",
+        "km": 148.5,
+        "kind": "mar"
+      },
+      {
+        "id": "USA",
+        "km": 152.1,
+        "kind": "mar"
+      },
+      {
+        "id": "GBR",
+        "km": 193.3,
+        "kind": "mar"
+      },
+      {
+        "id": "MEX",
+        "km": 201.4,
+        "kind": "mar"
+      }
+    ],
+    "CYP": [
+      {
+        "id": "TUR",
+        "km": 72.8,
+        "kind": "mar"
+      },
+      {
+        "id": "SYR",
+        "km": 109.9,
+        "kind": "mar"
+      },
+      {
+        "id": "LBN",
+        "km": 177.3,
+        "kind": "mar"
+      },
+      {
+        "id": "ISR",
+        "km": 232.8,
+        "kind": "mar"
+      }
+    ],
+    "CZE": [
+      {
+        "id": "AUT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "POL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 67.5,
+        "kind": "mar"
+      }
+    ],
+    "DEU": [
+      {
+        "id": "AUT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BEL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DNK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LUX",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NLD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "POL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LIE",
+        "km": 28.2,
+        "kind": "mar"
+      },
+      {
+        "id": "ITA",
+        "km": 48.8,
+        "kind": "mar"
+      },
+      {
+        "id": "SWE",
+        "km": 72.3,
+        "kind": "mar"
+      }
+    ],
+    "DJI": [
+      {
+        "id": "ERI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ETH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SOM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "YEM",
+        "km": 32.4,
+        "kind": "mar"
+      }
+    ],
+    "DMA": [
+      {
+        "id": "FRA",
+        "km": 32.6,
+        "kind": "mar"
+      },
+      {
+        "id": "LCA",
+        "km": 134.1,
+        "kind": "mar"
+      },
+      {
+        "id": "GBR",
+        "km": 137.8,
+        "kind": "mar"
+      },
+      {
+        "id": "ATG",
+        "km": 154.1,
+        "kind": "mar"
+      },
+      {
+        "id": "KNA",
+        "km": 200.8,
+        "kind": "mar"
+      },
+      {
+        "id": "VCT",
+        "km": 208.1,
+        "kind": "mar"
+      }
+    ],
+    "DNK": [
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SWE",
+        "km": 5.4,
+        "kind": "mar"
+      },
+      {
+        "id": "CAN",
+        "km": 52.8,
+        "kind": "mar"
+      },
+      {
+        "id": "POL",
+        "km": 98.3,
+        "kind": "mar"
+      },
+      {
+        "id": "ISL",
+        "km": 353.9,
+        "kind": "mais-proximo"
+      }
+    ],
+    "DOM": [
+      {
+        "id": "HTI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "USA",
+        "km": 63.9,
+        "kind": "mar"
+      },
+      {
+        "id": "BHS",
+        "km": 201.0,
+        "kind": "mar"
+      }
+    ],
+    "DZA": [
+      {
+        "id": "LBY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MLI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MRT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MAR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NER",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "ECU": [
+      {
+        "id": "COL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PER",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "EGY": [
+      {
+        "id": "ISR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SDN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PSE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JOR",
+        "km": 7.2,
+        "kind": "mar"
+      },
+      {
+        "id": "SAU",
+        "km": 13.2,
+        "kind": "mar"
+      }
+    ],
+    "ERI": [
+      {
+        "id": "DJI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ETH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SDN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "YEM",
+        "km": 38.0,
+        "kind": "mar"
+      }
+    ],
+    "ESP": [
+      {
+        "id": "AND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PRT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MAR",
+        "km": 17.0,
+        "kind": "mar"
+      }
+    ],
+    "EST": [
+      {
+        "id": "LVA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FIN",
+        "km": 61.4,
+        "kind": "mar"
+      }
+    ],
+    "ETH": [
+      {
+        "id": "DJI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ERI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SOM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SSD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SDN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "FIN": [
+      {
+        "id": "NOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SWE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "EST",
+        "km": 61.4,
+        "kind": "mar"
+      }
+    ],
+    "FJI": [
+      {
+        "id": "FRA",
+        "km": 277.7,
+        "kind": "mais-proximo"
+      },
+      {
+        "id": "TON",
+        "km": 351.6,
+        "kind": "mais-proximo"
+      },
+      {
+        "id": "TUV",
+        "km": 492.3,
+        "kind": "mais-proximo"
+      }
+    ],
+    "FRA": [
+      {
+        "id": "AND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BEL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ITA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LUX",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MCO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NLD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ESP",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SUR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GBR",
+        "km": 9.1,
+        "kind": "mar"
+      },
+      {
+        "id": "CAN",
+        "km": 20.0,
+        "kind": "mar"
+      },
+      {
+        "id": "DMA",
+        "km": 32.6,
+        "kind": "mar"
+      },
+      {
+        "id": "LCA",
+        "km": 37.2,
+        "kind": "mar"
+      },
+      {
+        "id": "KNA",
+        "km": 52.6,
+        "kind": "mar"
+      },
+      {
+        "id": "ATG",
+        "km": 61.8,
+        "kind": "mar"
+      },
+      {
+        "id": "COM",
+        "km": 69.8,
+        "kind": "mar"
+      },
+      {
+        "id": "VCT",
+        "km": 121.8,
+        "kind": "mar"
+      },
+      {
+        "id": "MUS",
+        "km": 172.9,
+        "kind": "mar"
+      },
+      {
+        "id": "BRB",
+        "km": 179.7,
+        "kind": "mar"
+      },
+      {
+        "id": "VUT",
+        "km": 215.9,
+        "kind": "mar"
+      },
+      {
+        "id": "FJI",
+        "km": 277.7,
+        "kind": "mais-proximo"
+      },
+      {
+        "id": "MDG",
+        "km": 307.1,
+        "kind": "mais-proximo"
+      }
+    ],
+    "FSM": [
+      {
+        "id": "PLW",
+        "km": 420.8,
+        "kind": "mais-proximo"
+      }
+    ],
+    "GAB": [
+      {
+        "id": "CMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GNQ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "STP",
+        "km": 236.2,
+        "kind": "mar"
+      }
+    ],
+    "GBR": [
+      {
+        "id": "IRL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "USA",
+        "km": 4.6,
+        "kind": "mar"
+      },
+      {
+        "id": "FRA",
+        "km": 9.1,
+        "kind": "mar"
+      },
+      {
+        "id": "NLD",
+        "km": 12.0,
+        "kind": "mar"
+      },
+      {
+        "id": "ATG",
+        "km": 40.5,
+        "kind": "mar"
+      },
+      {
+        "id": "KNA",
+        "km": 50.5,
+        "kind": "mar"
+      },
+      {
+        "id": "BHS",
+        "km": 67.4,
+        "kind": "mar"
+      },
+      {
+        "id": "BEL",
+        "km": 80.1,
+        "kind": "mar"
+      },
+      {
+        "id": "DMA",
+        "km": 137.8,
+        "kind": "mar"
+      },
+      {
+        "id": "CUB",
+        "km": 193.3,
+        "kind": "mar"
+      },
+      {
+        "id": "JAM",
+        "km": 214.9,
+        "kind": "mar"
+      }
+    ],
+    "GEO": [
+      {
+        "id": "ARM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "AZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "GHA": [
+      {
+        "id": "BFA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CIV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TGO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BEN",
+        "km": 43.2,
+        "kind": "mar"
+      }
+    ],
+    "GIN": [
+      {
+        "id": "CIV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GNB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MLI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SLE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GMB",
+        "km": 74.2,
+        "kind": "mar"
+      }
+    ],
+    "GMB": [
+      {
+        "id": "SEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GNB",
+        "km": 61.9,
+        "kind": "mar"
+      },
+      {
+        "id": "GIN",
+        "km": 74.2,
+        "kind": "mar"
+      }
+    ],
+    "GNB": [
+      {
+        "id": "GIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GMB",
+        "km": 61.9,
+        "kind": "mar"
+      }
+    ],
+    "GNQ": [
+      {
+        "id": "CMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GAB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "STP",
+        "km": 209.5,
+        "kind": "mar"
+      }
+    ],
+    "GRC": [
+      {
+        "id": "ALB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BGR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MKD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "GRD": [
+      {
+        "id": "VCT",
+        "km": 59.3,
+        "kind": "mar"
+      },
+      {
+        "id": "TTO",
+        "km": 129.6,
+        "kind": "mar"
+      },
+      {
+        "id": "VEN",
+        "km": 140.6,
+        "kind": "mar"
+      },
+      {
+        "id": "LCA",
+        "km": 180.0,
+        "kind": "mar"
+      },
+      {
+        "id": "BRB",
+        "km": 236.7,
+        "kind": "mar"
+      }
+    ],
+    "GTM": [
+      {
+        "id": "BLZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SLV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MEX",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "GUY": [
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SUR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "VEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TTO",
+        "km": 206.6,
+        "kind": "mar"
+      }
+    ],
+    "HND": [
+      {
+        "id": "SLV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GTM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NIC",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BLZ",
+        "km": 59.6,
+        "kind": "mar"
+      }
+    ],
+    "HRV": [
+      {
+        "id": "BIH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MNE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SRB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ITA",
+        "km": 14.1,
+        "kind": "mar"
+      },
+      {
+        "id": "AUT",
+        "km": 35.1,
+        "kind": "mar"
+      },
+      {
+        "id": "ALB",
+        "km": 69.3,
+        "kind": "mar"
+      }
+    ],
+    "HTI": [
+      {
+        "id": "DOM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CUB",
+        "km": 88.4,
+        "kind": "mar"
+      },
+      {
+        "id": "BHS",
+        "km": 102.5,
+        "kind": "mar"
+      },
+      {
+        "id": "JAM",
+        "km": 192.7,
+        "kind": "mar"
+      }
+    ],
+    "HUN": [
+      {
+        "id": "AUT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HRV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ROU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SRB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UKR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CZE",
+        "km": 67.5,
+        "kind": "mar"
+      },
+      {
+        "id": "BIH",
+        "km": 69.0,
+        "kind": "mar"
+      },
+      {
+        "id": "POL",
+        "km": 77.2,
+        "kind": "mar"
+      }
+    ],
+    "IDN": [
+      {
+        "id": "MYS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PNG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TLS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SGP",
+        "km": 17.7,
+        "kind": "mar"
+      },
+      {
+        "id": "BRN",
+        "km": 44.2,
+        "kind": "mar"
+      },
+      {
+        "id": "AUS",
+        "km": 165.0,
+        "kind": "mar"
+      },
+      {
+        "id": "PHL",
+        "km": 189.9,
+        "kind": "mar"
+      },
+      {
+        "id": "PLW",
+        "km": 278.8,
+        "kind": "mais-proximo"
+      }
+    ],
+    "IND": [
+      {
+        "id": "BGD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BTN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NPL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PAK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LKA",
+        "km": 38.2,
+        "kind": "mar"
+      },
+      {
+        "id": "MDV",
+        "km": 446.0,
+        "kind": "mais-proximo"
+      }
+    ],
+    "IRL": [
+      {
+        "id": "GBR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "IRN": [
+      {
+        "id": "AFG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ARM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "AZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRQ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PAK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TKM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KWT",
+        "km": 23.0,
+        "kind": "mar"
+      },
+      {
+        "id": "OMN",
+        "km": 56.5,
+        "kind": "mar"
+      },
+      {
+        "id": "ARE",
+        "km": 71.9,
+        "kind": "mar"
+      },
+      {
+        "id": "BHR",
+        "km": 205.6,
+        "kind": "mar"
+      }
+    ],
+    "IRQ": [
+      {
+        "id": "IRN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KWT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SAU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SYR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "ISL": [
+      {
+        "id": "DNK",
+        "km": 353.9,
+        "kind": "mais-proximo"
+      }
+    ],
+    "ISR": [
+      {
+        "id": "EGY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SYR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PSE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SAU",
+        "km": 14.4,
+        "kind": "mar"
+      },
+      {
+        "id": "CYP",
+        "km": 232.8,
+        "kind": "mar"
+      }
+    ],
+    "ITA": [
+      {
+        "id": "AUT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "VAT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MCO",
+        "km": 4.6,
+        "kind": "mar"
+      },
+      {
+        "id": "HRV",
+        "km": 14.1,
+        "kind": "mar"
+      },
+      {
+        "id": "DEU",
+        "km": 48.8,
+        "kind": "mar"
+      },
+      {
+        "id": "LIE",
+        "km": 64.6,
+        "kind": "mar"
+      },
+      {
+        "id": "TUN",
+        "km": 72.4,
+        "kind": "mar"
+      },
+      {
+        "id": "ALB",
+        "km": 76.1,
+        "kind": "mar"
+      },
+      {
+        "id": "MLT",
+        "km": 82.4,
+        "kind": "mar"
+      }
+    ],
+    "JAM": [
+      {
+        "id": "CUB",
+        "km": 148.5,
+        "kind": "mar"
+      },
+      {
+        "id": "HTI",
+        "km": 192.7,
+        "kind": "mar"
+      },
+      {
+        "id": "GBR",
+        "km": 214.9,
+        "kind": "mar"
+      }
+    ],
+    "JOR": [
+      {
+        "id": "IRQ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ISR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SAU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SYR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PSE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "EGY",
+        "km": 7.2,
+        "kind": "mar"
+      },
+      {
+        "id": "LBN",
+        "km": 47.5,
+        "kind": "mar"
+      }
+    ],
+    "JPN": [
+      {
+        "id": "RUS",
+        "km": 6.2,
+        "kind": "mar"
+      },
+      {
+        "id": "KOR",
+        "km": 59.1,
+        "kind": "mar"
+      },
+      {
+        "id": "TWN",
+        "km": 189.3,
+        "kind": "mar"
+      }
+    ],
+    "KAZ": [
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KGZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TKM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UZB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MNG",
+        "km": 36.7,
+        "kind": "mar"
+      },
+      {
+        "id": "TJK",
+        "km": 49.3,
+        "kind": "mar"
+      }
+    ],
+    "KEN": [
+      {
+        "id": "ETH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SOM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SSD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UGA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "KGZ": [
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KAZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TJK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UZB",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "KHM": [
+      {
+        "id": "LAO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "THA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "VNM",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "KIR": [
+      {
+        "id": "NRU",
+        "km": 288.1,
+        "kind": "mais-proximo"
+      },
+      {
+        "id": "MHL",
+        "km": 443.5,
+        "kind": "mais-proximo"
+      }
+    ],
+    "KNA": [
+      {
+        "id": "NLD",
+        "km": 16.8,
+        "kind": "mar"
+      },
+      {
+        "id": "GBR",
+        "km": 50.5,
+        "kind": "mar"
+      },
+      {
+        "id": "FRA",
+        "km": 52.6,
+        "kind": "mar"
+      },
+      {
+        "id": "ATG",
+        "km": 68.7,
+        "kind": "mar"
+      },
+      {
+        "id": "USA",
+        "km": 189.7,
+        "kind": "mar"
+      },
+      {
+        "id": "DMA",
+        "km": 200.8,
+        "kind": "mar"
+      }
+    ],
+    "KOR": [
+      {
+        "id": "PRK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JPN",
+        "km": 59.1,
+        "kind": "mar"
+      }
+    ],
+    "KWT": [
+      {
+        "id": "IRQ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SAU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRN",
+        "km": 23.0,
+        "kind": "mar"
+      }
+    ],
+    "LAO": [
+      {
+        "id": "KHM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "THA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "VNM",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "LBN": [
+      {
+        "id": "ISR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SYR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JOR",
+        "km": 47.5,
+        "kind": "mar"
+      },
+      {
+        "id": "PSE",
+        "km": 61.4,
+        "kind": "mar"
+      },
+      {
+        "id": "CYP",
+        "km": 177.3,
+        "kind": "mar"
+      }
+    ],
+    "LBR": [
+      {
+        "id": "CIV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SLE",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "LBY": [
+      {
+        "id": "DZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TCD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "EGY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NER",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SDN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "LCA": [
+      {
+        "id": "FRA",
+        "km": 37.2,
+        "kind": "mar"
+      },
+      {
+        "id": "VCT",
+        "km": 44.6,
+        "kind": "mar"
+      },
+      {
+        "id": "DMA",
+        "km": 134.1,
+        "kind": "mar"
+      },
+      {
+        "id": "BRB",
+        "km": 146.8,
+        "kind": "mar"
+      },
+      {
+        "id": "GRD",
+        "km": 180.0,
+        "kind": "mar"
+      }
+    ],
+    "LIE": [
+      {
+        "id": "AUT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 28.2,
+        "kind": "mar"
+      },
+      {
+        "id": "ITA",
+        "km": 64.6,
+        "kind": "mar"
+      }
+    ],
+    "LKA": [
+      {
+        "id": "IND",
+        "km": 38.2,
+        "kind": "mar"
+      }
+    ],
+    "LSO": [
+      {
+        "id": "ZAF",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "LTU": [
+      {
+        "id": "BLR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LVA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "POL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "LUX": [
+      {
+        "id": "BEL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NLD",
+        "km": 64.9,
+        "kind": "mar"
+      }
+    ],
+    "LVA": [
+      {
+        "id": "BLR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "EST",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LTU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "MAR": [
+      {
+        "id": "DZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MRT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ESP",
+        "km": 17.0,
+        "kind": "mar"
+      }
+    ],
+    "MCO": [
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ITA",
+        "km": 4.6,
+        "kind": "mar"
+      }
+    ],
+    "MDA": [
+      {
+        "id": "ROU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UKR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "MDG": [
+      {
+        "id": "FRA",
+        "km": 307.1,
+        "kind": "mais-proximo"
+      },
+      {
+        "id": "SYC",
+        "km": 1061.4,
+        "kind": "mais-proximo"
+      }
+    ],
+    "MDV": [
+      {
+        "id": "IND",
+        "km": 446.0,
+        "kind": "mais-proximo"
+      }
+    ],
+    "MEX": [
+      {
+        "id": "BLZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GTM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "USA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CUB",
+        "km": 201.4,
+        "kind": "mar"
+      }
+    ],
+    "MHL": [
+      {
+        "id": "KIR",
+        "km": 443.5,
+        "kind": "mais-proximo"
+      }
+    ],
+    "MKD": [
+      {
+        "id": "ALB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BGR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GRC",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SRB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MNE",
+        "km": 85.5,
+        "kind": "mar"
+      }
+    ],
+    "MLI": [
+      {
+        "id": "DZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BFA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CIV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MRT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NER",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SEN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "MLT": [
+      {
+        "id": "ITA",
+        "km": 82.4,
+        "kind": "mar"
+      }
+    ],
+    "MMR": [
+      {
+        "id": "BGD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LAO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "THA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "MNE": [
+      {
+        "id": "ALB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BIH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HRV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SRB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MKD",
+        "km": 85.5,
+        "kind": "mar"
+      }
+    ],
+    "MNG": [
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KAZ",
+        "km": 36.7,
+        "kind": "mar"
+      }
+    ],
+    "MOZ": [
+      {
+        "id": "SWZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MWI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZMB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZWE",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "MRT": [
+      {
+        "id": "DZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MLI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MAR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SEN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "MUS": [
+      {
+        "id": "FRA",
+        "km": 172.9,
+        "kind": "mar"
+      }
+    ],
+    "MWI": [
+      {
+        "id": "MOZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZMB",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "MYS": [
+      {
+        "id": "BRN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IDN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "THA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SGP",
+        "km": 3.0,
+        "kind": "mar"
+      },
+      {
+        "id": "PHL",
+        "km": 53.7,
+        "kind": "mar"
+      }
+    ],
+    "NAM": [
+      {
+        "id": "AGO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BWA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZMB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZWE",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "NER": [
+      {
+        "id": "DZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BFA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TCD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MLI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NGA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CMR",
+        "km": 85.2,
+        "kind": "mar"
+      }
+    ],
+    "NGA": [
+      {
+        "id": "BEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TCD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NER",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "NIC": [
+      {
+        "id": "CRI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SLV",
+        "km": 36.3,
+        "kind": "mar"
+      }
+    ],
+    "NLD": [
+      {
+        "id": "BEL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GBR",
+        "km": 12.0,
+        "kind": "mar"
+      },
+      {
+        "id": "KNA",
+        "km": 16.8,
+        "kind": "mar"
+      },
+      {
+        "id": "VEN",
+        "km": 29.5,
+        "kind": "mar"
+      },
+      {
+        "id": "LUX",
+        "km": 64.9,
+        "kind": "mar"
+      },
+      {
+        "id": "ATG",
+        "km": 115.4,
+        "kind": "mar"
+      }
+    ],
+    "NOR": [
+      {
+        "id": "FIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SWE",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "NPL": [
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BGD",
+        "km": 25.1,
+        "kind": "mar"
+      },
+      {
+        "id": "BTN",
+        "km": 68.0,
+        "kind": "mar"
+      }
+    ],
+    "NRU": [
+      {
+        "id": "KIR",
+        "km": 288.1,
+        "kind": "mais-proximo"
+      }
+    ],
+    "NZL": [
+      {
+        "id": "TON",
+        "km": 422.1,
+        "kind": "mais-proximo"
+      }
+    ],
+    "OMN": [
+      {
+        "id": "SAU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ARE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "YEM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRN",
+        "km": 56.5,
+        "kind": "mar"
+      }
+    ],
+    "PAK": [
+      {
+        "id": "AFG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TJK",
+        "km": 17.9,
+        "kind": "mar"
+      }
+    ],
+    "PAN": [
+      {
+        "id": "COL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CRI",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "PER": [
+      {
+        "id": "BOL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ECU",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "PHL": [
+      {
+        "id": "MYS",
+        "km": 53.7,
+        "kind": "mar"
+      },
+      {
+        "id": "TWN",
+        "km": 159.1,
+        "kind": "mar"
+      },
+      {
+        "id": "IDN",
+        "km": 189.9,
+        "kind": "mar"
+      }
+    ],
+    "PLW": [
+      {
+        "id": "IDN",
+        "km": 278.8,
+        "kind": "mais-proximo"
+      },
+      {
+        "id": "FSM",
+        "km": 420.8,
+        "kind": "mais-proximo"
+      }
+    ],
+    "PNG": [
+      {
+        "id": "IDN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SLB",
+        "km": 12.4,
+        "kind": "mar"
+      },
+      {
+        "id": "AUS",
+        "km": 93.0,
+        "kind": "mar"
+      }
+    ],
+    "POL": [
+      {
+        "id": "BLR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DEU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LTU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UKR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 77.2,
+        "kind": "mar"
+      },
+      {
+        "id": "DNK",
+        "km": 98.3,
+        "kind": "mar"
+      }
+    ],
+    "PRK": [
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "PRT": [
+      {
+        "id": "ESP",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "PRY": [
+      {
+        "id": "ARG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BOL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "PSE": [
+      {
+        "id": "EGY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ISR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SYR",
+        "km": 43.7,
+        "kind": "mar"
+      },
+      {
+        "id": "LBN",
+        "km": 61.4,
+        "kind": "mar"
+      }
+    ],
+    "QAT": [
+      {
+        "id": "SAU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BHR",
+        "km": 34.0,
+        "kind": "mar"
+      },
+      {
+        "id": "ARE",
+        "km": 40.0,
+        "kind": "mar"
+      }
+    ],
+    "ROU": [
+      {
+        "id": "BGR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MDA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SRB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UKR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVK",
+        "km": 75.2,
+        "kind": "mar"
+      }
+    ],
+    "RUS": [
+      {
+        "id": "AZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BLR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "EST",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GEO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KAZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PRK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LVA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LTU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MNG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "POL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UKR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JPN",
+        "km": 6.2,
+        "kind": "mar"
+      },
+      {
+        "id": "USA",
+        "km": 86.9,
+        "kind": "mar"
+      }
+    ],
+    "RWA": [
+      {
+        "id": "BDI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UGA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "SAU": [
+      {
+        "id": "IRQ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KWT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "OMN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "QAT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ARE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "YEM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "EGY",
+        "km": 13.2,
+        "kind": "mar"
+      },
+      {
+        "id": "ISR",
+        "km": 14.4,
+        "kind": "mar"
+      },
+      {
+        "id": "BHR",
+        "km": 26.3,
+        "kind": "mar"
+      },
+      {
+        "id": "SYR",
+        "km": 91.8,
+        "kind": "mar"
+      }
+    ],
+    "SDN": [
+      {
+        "id": "CAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TCD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "EGY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ERI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ETH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SSD",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "SEN": [
+      {
+        "id": "GMB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GNB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MLI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MRT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CPV",
+        "km": 572.4,
+        "kind": "mais-proximo"
+      }
+    ],
+    "SGP": [
+      {
+        "id": "MYS",
+        "km": 3.0,
+        "kind": "mar"
+      },
+      {
+        "id": "IDN",
+        "km": 17.7,
+        "kind": "mar"
+      }
+    ],
+    "SLB": [
+      {
+        "id": "PNG",
+        "km": 12.4,
+        "kind": "mar"
+      },
+      {
+        "id": "VUT",
+        "km": 234.0,
+        "kind": "mar"
+      }
+    ],
+    "SLE": [
+      {
+        "id": "GIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBR",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "SLV": [
+      {
+        "id": "GTM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HND",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NIC",
+        "km": 36.3,
+        "kind": "mar"
+      }
+    ],
+    "SMR": [
+      {
+        "id": "ITA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "SOM": [
+      {
+        "id": "DJI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ETH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KEN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "SRB": [
+      {
+        "id": "ALB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BIH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BGR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HRV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MNE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MKD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ROU",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "SSD": [
+      {
+        "id": "CAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ETH",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SDN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UGA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "STP": [
+      {
+        "id": "GNQ",
+        "km": 209.5,
+        "kind": "mar"
+      },
+      {
+        "id": "GAB",
+        "km": 236.2,
+        "kind": "mar"
+      }
+    ],
+    "SUR": [
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "FRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GUY",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "SVK": [
+      {
+        "id": "AUT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "POL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UKR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ROU",
+        "km": 75.2,
+        "kind": "mar"
+      }
+    ],
+    "SVN": [
+      {
+        "id": "AUT",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HRV",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ITA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BIH",
+        "km": 47.6,
+        "kind": "mar"
+      }
+    ],
+    "SWE": [
+      {
+        "id": "FIN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DNK",
+        "km": 5.4,
+        "kind": "mar"
+      },
+      {
+        "id": "DEU",
+        "km": 72.3,
+        "kind": "mar"
+      }
+    ],
+    "SWZ": [
+      {
+        "id": "MOZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZAF",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "SYC": [
+      {
+        "id": "MDG",
+        "km": 1061.4,
+        "kind": "mais-proximo"
+      }
+    ],
+    "SYR": [
+      {
+        "id": "IRQ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ISR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "JOR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TUR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PSE",
+        "km": 43.7,
+        "kind": "mar"
+      },
+      {
+        "id": "SAU",
+        "km": 91.8,
+        "kind": "mar"
+      },
+      {
+        "id": "CYP",
+        "km": 109.9,
+        "kind": "mar"
+      }
+    ],
+    "TCD": [
+      {
+        "id": "CMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NER",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NGA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SDN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "TGO": [
+      {
+        "id": "BEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BFA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GHA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "THA": [
+      {
+        "id": "KHM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LAO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MYS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MMR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "VNM",
+        "km": 90.3,
+        "kind": "mar"
+      }
+    ],
+    "TJK": [
+      {
+        "id": "AFG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KGZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UZB",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "PAK",
+        "km": 17.9,
+        "kind": "mar"
+      },
+      {
+        "id": "KAZ",
+        "km": 49.3,
+        "kind": "mar"
+      }
+    ],
+    "TKM": [
+      {
+        "id": "AFG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KAZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UZB",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "TLS": [
+      {
+        "id": "IDN",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "TON": [
+      {
+        "id": "FJI",
+        "km": 351.6,
+        "kind": "mais-proximo"
+      },
+      {
+        "id": "NZL",
+        "km": 422.1,
+        "kind": "mais-proximo"
+      }
+    ],
+    "TTO": [
+      {
+        "id": "VEN",
+        "km": 17.4,
+        "kind": "mar"
+      },
+      {
+        "id": "GRD",
+        "km": 129.6,
+        "kind": "mar"
+      },
+      {
+        "id": "VCT",
+        "km": 171.0,
+        "kind": "mar"
+      },
+      {
+        "id": "GUY",
+        "km": 206.6,
+        "kind": "mar"
+      },
+      {
+        "id": "BRB",
+        "km": 220.3,
+        "kind": "mar"
+      }
+    ],
+    "TUN": [
+      {
+        "id": "DZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LBY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ITA",
+        "km": 72.4,
+        "kind": "mar"
+      }
+    ],
+    "TUR": [
+      {
+        "id": "ARM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "AZE",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BGR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GEO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GRC",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "IRQ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SYR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CYP",
+        "km": 72.8,
+        "kind": "mar"
+      }
+    ],
+    "TUV": [
+      {
+        "id": "FJI",
+        "km": 492.3,
+        "kind": "mais-proximo"
+      }
+    ],
+    "TWN": [
+      {
+        "id": "CHN",
+        "km": 8.3,
+        "kind": "mar"
+      },
+      {
+        "id": "PHL",
+        "km": 159.1,
+        "kind": "mar"
+      },
+      {
+        "id": "JPN",
+        "km": 189.3,
+        "kind": "mar"
+      }
+    ],
+    "TZA": [
+      {
+        "id": "BDI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MWI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MOZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RWA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "UGA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZMB",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "UGA": [
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KEN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RWA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SSD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BDI",
+        "km": 96.0,
+        "kind": "mar"
+      }
+    ],
+    "UKR": [
+      {
+        "id": "BLR",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "HUN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MDA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "POL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ROU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "RUS",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SVK",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "URY": [
+      {
+        "id": "ARG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "USA": [
+      {
+        "id": "CAN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MEX",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GBR",
+        "km": 4.6,
+        "kind": "mar"
+      },
+      {
+        "id": "DOM",
+        "km": 63.9,
+        "kind": "mar"
+      },
+      {
+        "id": "WSM",
+        "km": 74.4,
+        "kind": "mar"
+      },
+      {
+        "id": "RUS",
+        "km": 86.9,
+        "kind": "mar"
+      },
+      {
+        "id": "BHS",
+        "km": 105.5,
+        "kind": "mar"
+      },
+      {
+        "id": "CUB",
+        "km": 152.1,
+        "kind": "mar"
+      },
+      {
+        "id": "KNA",
+        "km": 189.7,
+        "kind": "mar"
+      }
+    ],
+    "UZB": [
+      {
+        "id": "AFG",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KAZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "KGZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TJK",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TKM",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "VAT": [
+      {
+        "id": "ITA",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "VCT": [
+      {
+        "id": "LCA",
+        "km": 44.6,
+        "kind": "mar"
+      },
+      {
+        "id": "GRD",
+        "km": 59.3,
+        "kind": "mar"
+      },
+      {
+        "id": "FRA",
+        "km": 121.8,
+        "kind": "mar"
+      },
+      {
+        "id": "BRB",
+        "km": 160.1,
+        "kind": "mar"
+      },
+      {
+        "id": "TTO",
+        "km": 171.0,
+        "kind": "mar"
+      },
+      {
+        "id": "DMA",
+        "km": 208.1,
+        "kind": "mar"
+      },
+      {
+        "id": "VEN",
+        "km": 223.8,
+        "kind": "mar"
+      }
+    ],
+    "VEN": [
+      {
+        "id": "BRA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COL",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "GUY",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TTO",
+        "km": 17.4,
+        "kind": "mar"
+      },
+      {
+        "id": "NLD",
+        "km": 29.5,
+        "kind": "mar"
+      },
+      {
+        "id": "GRD",
+        "km": 140.6,
+        "kind": "mar"
+      },
+      {
+        "id": "VCT",
+        "km": 223.8,
+        "kind": "mar"
+      }
+    ],
+    "VNM": [
+      {
+        "id": "KHM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "CHN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LAO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "THA",
+        "km": 90.3,
+        "kind": "mar"
+      }
+    ],
+    "VUT": [
+      {
+        "id": "FRA",
+        "km": 215.9,
+        "kind": "mar"
+      },
+      {
+        "id": "SLB",
+        "km": 234.0,
+        "kind": "mar"
+      }
+    ],
+    "WSM": [
+      {
+        "id": "USA",
+        "km": 74.4,
+        "kind": "mar"
+      }
+    ],
+    "YEM": [
+      {
+        "id": "OMN",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SAU",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "DJI",
+        "km": 32.4,
+        "kind": "mar"
+      },
+      {
+        "id": "ERI",
+        "km": 38.0,
+        "kind": "mar"
+      }
+    ],
+    "ZAF": [
+      {
+        "id": "BWA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "SWZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "LSO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MOZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NAM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZWE",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "ZMB": [
+      {
+        "id": "AGO",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "BWA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "COD",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MWI",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MOZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NAM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "TZA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZWE",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ],
+    "ZWE": [
+      {
+        "id": "BWA",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "MOZ",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "NAM",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZAF",
+        "km": 0.0,
+        "kind": "terra"
+      },
+      {
+        "id": "ZMB",
+        "km": 0.0,
+        "kind": "terra"
+      }
+    ]
+  }
+}
