@@ -97,6 +97,10 @@ Quando falta efetivo ou gasto, o JSON marca `forcesEstimated` ou `spendEstimated
 
 O SIPRI pede crédito e restringe uso comercial da base completa. Este repositório guarda só o recorte necessário ao jogo, com a fonte citada.
 
+## GitHub Pages
+
+O site publicado fica em https://braudock.github.io/conquista-mundial/. O workflow `.github/workflows/pages.yml` gera a versão estática com base `/conquista-mundial/` e publica pelo GitHub Actions.
+
 ## Como rodar
 
 ```bash

@@ -50,10 +50,11 @@ function kindLabel(kind: NeighborLink["kind"]): string {
 }
 
 async function boot(): Promise<void> {
+  const base = import.meta.env.BASE_URL;
   const [countriesPayload, adjacencyPayload, mapIndex] = await Promise.all([
-    fetch("./data/countries.json").then((response) => response.json()),
-    fetch("./data/adjacency.json").then((response) => response.json()),
-    fetch("./data/map-index.json").then((response) => response.json()),
+    fetch(`${base}data/countries.json`).then((response) => response.json()),
+    fetch(`${base}data/adjacency.json`).then((response) => response.json()),
+    fetch(`${base}data/map-index.json`).then((response) => response.json()),
   ]);
   state.world = {
     countries: countriesPayload.countries,
@@ -349,7 +350,7 @@ function mountMap(mode: "select" | "game"): void {
   map.onPick = (owner) => {
     if (owner) selectCountry(owner);
   };
-  void map.load("./data/world-10m.json", state.owners).then(() => {
+  void map.load(`${import.meta.env.BASE_URL}data/world-10m.json`, state.owners).then(() => {
     paintMap();
     const focusId = state.selected ?? state.game?.playerId;
     if (mode === "game" && state.cameraLocked && state.camera) {
